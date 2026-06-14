@@ -1,0 +1,7 @@
+# Zeilenenden konsistent normalisieren: im Repo immer LF
+* text=auto eol=lf
+
+# ExtendScript- und JSON-Dateien explizit als Text behandeln
+*.jsx   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf

@@ -1,0 +1,41 @@
+# === Betriebssystem ===
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# === Editoren / IDEs ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Adobe ExtendScript Toolkit / Build-Reste
+*.bak
+*.tmp
+*.log
+*.jsxbin
+
+# === Cursor / Agent ===
+.cursor/
